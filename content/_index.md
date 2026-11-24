@@ -9,6 +9,8 @@ imerssCover: true
 
 A community-driven inventory of life on Galiano Island, since 2016.
 
+![BioGaliano logo](images/2497-LOGO_WEBSITE.jpg)
+
 <div class="imerss-lead">
 <a class="imerss-btn imerss-btn-lg imerss-btn-primary me-3 mb-4" href="about/">Learn More</a>
 </div>
