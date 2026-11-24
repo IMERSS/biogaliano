@@ -2,30 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/</loc>
+    <loc>https://biogaliano.org/</loc>
+    <lastmod>2023-02-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/about/</loc>
+    <loc>https://biogaliano.org/news/2023-02-25-galiano-island-harnesses-inaturalist-to-detect-historical-changes-in-the-local-bumble-bee-community/</loc>
+    <lastmod>2023-02-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/biodiversity/</loc>
+    <loc>https://biogaliano.org/news/</loc>
+    <lastmod>2023-02-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/categories/</loc>
+    <loc>https://biogaliano.org/news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/</loc>
+    <lastmod>2022-03-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/community/</loc>
+    <loc>https://biogaliano.org/about/</loc>
   </url><url>
-    <loc>/inaturalist/</loc>
+    <loc>https://biogaliano.org/biodiversity/</loc>
   </url><url>
-    <loc>/biodiversity/life-list/</loc>
+    <loc>https://biogaliano.org/categories/</loc>
   </url><url>
-    <loc>/news/</loc>
+    <loc>https://biogaliano.org/community/</loc>
   </url><url>
-    <loc>/places/</loc>
+    <loc>https://biogaliano.org/inaturalist/</loc>
   </url><url>
-    <loc>/records/</loc>
+    <loc>https://biogaliano.org/biodiversity/life-list/</loc>
   </url><url>
-    <loc>/biodiversity/species-at-risk/</loc>
+    <loc>https://biogaliano.org/places/</loc>
   </url><url>
-    <loc>/biodiversity/stats/</loc>
+    <loc>https://biogaliano.org/records/</loc>
   </url><url>
-    <loc>/tags/</loc>
+    <loc>https://biogaliano.org/biodiversity/species-at-risk/</loc>
+  </url><url>
+    <loc>https://biogaliano.org/biodiversity/stats/</loc>
+  </url><url>
+    <loc>https://biogaliano.org/tags/</loc>
   </url>
 </urlset>

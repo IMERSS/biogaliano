@@ -1,18 +1,269 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Biodiversity Galiano – News</title>
-    <link>/news/</link>
+    <link>https://biogaliano.org/news/</link>
     <description>Recent content in News on Biodiversity Galiano</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <lastBuildDate>Sat, 25 Feb 2023 00:00:00 +0000</lastBuildDate>
     
-      <atom:link href="/news/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://biogaliano.org/news/index.xml" rel="self" type="application/rss+xml" />
     
     
       
         
       
     
+    
+    <item>
+      <title>Galiano Island harnesses iNaturalist to detect historical changes in the local bumble bee community</title>
+      <link>https://biogaliano.org/news/2023-02-25-galiano-island-harnesses-inaturalist-to-detect-historical-changes-in-the-local-bumble-bee-community/</link>
+      <pubDate>Sat, 25 Feb 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://biogaliano.org/news/2023-02-25-galiano-island-harnesses-inaturalist-to-detect-historical-changes-in-the-local-bumble-bee-community/</guid>
+      <description>
+        
+        
+        &lt;p&gt;&lt;img src=&#34;../news/2023-02-25-galiano-island-harnesses-inaturalist-to-detect-historical-changes-in-the-local-bumble-bee-community/original.jpeg&#34; alt=&#34;&#34;  loading=&#34;lazy&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;Three bumble bee species have disappeared from Galiano Island, where they have not been seen since 1990: the Western Bumble Bee (&lt;em&gt;Bombus occidentalis&lt;/em&gt;), the Indiscriminate Cuckoo Bumble Bee (&lt;em&gt;Bombus insularis&lt;/em&gt;), and Suckley’s Cuckoo Bumble Bee (&lt;em&gt;Bombus suckleyi&lt;/em&gt;).&lt;/p&gt;
+&lt;p&gt;The Yellow-faced Bumble Bee (&lt;em&gt;Bombus vosnesenskii&lt;/em&gt;) is a new arrival on Galiano Island, having largely replaced the Western Bumble Bee in parts of its former range.&lt;/p&gt;
+&lt;p&gt;We recently conducted a systematic survey targeting bumble bees, and, combined with data from the community science platform iNaturalist, we’ve found strong evidence documenting historical change in this island community. Our results are reported in the paper “Evidence of bumble bee extirpation and colonization: Galiano Island, British Columbia, Canada” published in the journal Northwest Science, available &lt;a href=&#34;https://www.researchgate.net/publication/377195063_Evidence_of_Bumble_Bee_Extirpation_and_Colonization_Galiano_Island_British_Columbia_Canada&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;open access through Research Gate&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Baseline data are rare for many insect groups, making population analysis difficult. As a result, important pollinator species may undergo dramatic declines unnoticed. The emergence of community science platforms such as iNaturalist holds promise to address this challenge, as a novel approach to tracking biodiversity change. In this paper, we present evidence for historical change in an island bumble bee community, documenting the probable extirpation of three bumble bee species and a recent colonization event. Data from both intensive sampling using blue vane traps and from iNaturalist observations converged on the same estimate of species richness in the present data community, which significantly differed from our estimate of richness in the historical community. These results demonstrate the potential for community science to aid in the detection of biodiversity change through a comparison of historical collections and crowd-sourced biodiversity data. Looking forward, where collections data are lacking, data from iNaturalist may provide the baselines we need to understand future change.&lt;/p&gt;
+
+      </description>
+    </item>
+    
+    <item>
+      <title>Toward a Flora and Fauna of Galiano Island</title>
+      <link>https://biogaliano.org/news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/</link>
+      <pubDate>Thu, 10 Mar 2022 00:00:00 +0000</pubDate>
+      
+      <guid>https://biogaliano.org/news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/</guid>
+      <description>
+        
+        
+        &lt;img src=&#34;Algae_Kelp_3.jpg&#34; alt=&#34;algae image&#34; style=&#34;float: right; width: 120px; margin: 0 0 1em 1em;&#34;&gt;
+Our community is formalizing the results of the last century and a half of biodiversity research on Galiano Island, BC, with a series of taxonomic data papers summarizing the island’s flora and fauna. The first instalment in this series was published in the [Biodiversity Data Journal](https://bdj.pensoft.net/article/76050) in 2022, demonstrating the potential for community science to contribute to the global biodiversity research community.  Today our work continues, as we review records for over 4,000 species, across most major phylogenetic branches of the tree of life. As we progress in this initiative, we are at once advancing an inclusive, open-source framework supporting community-based biodiversity research and monitoring in the Salish Sea.
+&lt;p&gt;Galiano Island is part of the San Juan Archipelago, which spans the Canada-USA border in the rain shadow of the Olympic Mountains and Vancouver Island Ranges. This sheltered subregion of the Salish Sea has a Mediterranean-type climate that supports some of Canada’s most imperilled ecosystems, including the highest density of threatened species in British Columbia. The need to foster more meaningful expressions of community-based biodiversity research is especially important in regions such as the Salish Sea, where high biodiversity meets the threat of growing human populations and development. Evidence suggests that more coordinated approaches to biodiversity research, which strengthen connections between professionals and non-professionals, can help to mobilize significant amounts of biodiversity data at a time of critical need. Through this work, we aim to set an example for a localized biodiversity monitoring effort that can be adapted to the bioregional scale, encouraging a paradigm shift towards more inclusive biodiversity research practices.&lt;/p&gt;
+&lt;img src=&#34;Annelida_2-1.jpg&#34; alt=&#34;algae image&#34; style=&#34;float: left; width: 180px; margin: 0 0 1em 1em;&#34;&gt;
+&lt;p&gt;&lt;strong&gt;This initiative has enlisted a multidisciplinary, cross-cultural, and transboundary community of practice, including more than 30 taxonomic specialists in a review of the island dataset.
+Contributing authors are listed below.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contributing Authors&lt;/strong&gt;&lt;/p&gt;
+&lt;div class=&#34;hextra-cards hx:mt-4 hx:gap-4 hx:grid not-prose&#34; style=&#34;--hextra-cards-grid-cols: 3;&#34;&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;BRYOPHYTES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Bryophyta_hu_b81a185f3bcd2428.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;2069&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;BRYOPHYTES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Steve Joya, Terry McIntosh, Olivia Lee, Randal Mindell, Daniel Tucker&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;VASCULAR PLANTS&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Vascular_plants_hu_f4c3509c5188f858.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;717&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;VASCULAR PLANTS&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Quentin Cronk, Marta Donovan, Jamie Fenneman, David Giblin, Harvey Janszen, Hannah Marx, Alexander Wright&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;ALGAE&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Algae_Kelp_hu_b3ff79eee3c49c7a.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;1517&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;ALGAE&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Alice Chang, Bridgette Clarkston, Katy Hind, Laura Parfrey, Siobhan Schenk, Mark Webber&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;MACROFUNGI&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Fungi_hu_4275f98d7ab60ad2.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;864&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;MACROFUNGI&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Shannon Berch, Rene Zich&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;LICHENS&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Lichen_hu_6610df2d74824036.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;711&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;LICHENS&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Trevor Goward, Troy McMullin, Randal Mindell&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;MYXOMYCETES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Myxomycota_hu_a241b7d79d44117c.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;530&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;MYXOMYCETES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Pam Janszen&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;MARINE INVERTEBRATES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Annelida_hu_15eda2d5412f8ed0.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;419&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;MARINE INVERTEBRATES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Emily Adamczyk, Donna Gibbs, Heidi Gartner, Leslie Harris, Rick Harbo, Elaine Humphrey, Andy Lamb, Philip Lambert, Neil McDaniel&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;MARINE VERTEBRATES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Vertebrata_hu_781b26d0737f913c.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;319&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;MARINE VERTEBRATES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Donna Gibbs, Andy Lamb&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;SPIDERS&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Araneae_hu_868501a289e2d784.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;1078&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;SPIDERS&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Claudia Copley, Darren Copley, Robb Bennett&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;HEMIPTERA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Hemiptera_hu_bc21741eee263f0c.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;472&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;HEMIPTERA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Geoff Scudder, Diana Percy&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;BEETLES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Coleoptera_hu_2e419f7f9b105d14.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;1600&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;BEETLES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Scott Gilmore, Charlene Wood&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;HYMENOPTERA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Hymenoptera_hu_f62aa1d2abf2f060.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;619&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;HYMENOPTERA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Lincoln Best, Rob Higgins, Chris Ratzlaff&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;LEPIDOPTERA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Bryophyta_hu_b81a185f3bcd2428.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;2069&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;LEPIDOPTERA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Libby Avis, James Miskelly&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;ODONATA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Odonata_hu_e92a157c66b41c21.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;425&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;ODONATA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Rob Cannings&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;DIPTERA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Diptera_hu_9f2682852d87cea8.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;985&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;DIPTERA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Rob Cannings, Joel Gibson&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;ORTHOPTERA&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/PhyloPic.289a4625.Melissa-Broussard.Anostostomatidae_Deinacrida_Deinacrida-rugosa_Ensifera_Orthoptera_Stenopelmatoidea_Tettigoniidea_hu_5e6d5e69f4fd0352.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;1463&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;ORTHOPTERA&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;James Miskelly&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;HERPTILES&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Herptiles_hu_d1c69fd248d3c4bc.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;766&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;HERPTILES&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;David Cunnington&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;BIRDS&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Birds_hu_9098aabbbe7aa9f2.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;920&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;BIRDS&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Darren Copley, Michael Hoebel&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+  &lt;a class=&#34;hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:dark:border-neutral-700 hx:dark:bg-neutral-800 hx:dark:text-gray-50 hx:hover:shadow-lg hx:dark:hover:border-neutral-500 hx:dark:hover:bg-neutral-700&#34;&gt;&lt;img
+        alt=&#34;Mammals&#34;
+        class=&#34;hextra-card-image&#34;
+        loading=&#34;lazy&#34;
+        decoding=&#34;async&#34;
+        src=&#34;../news/2022-03-10-toward-a-flora-and-fauna-of-galiano-island/Mammalia_hu_acfb0168ec5466c5.webp&#34;
+        width=&#34;800&#34;
+        height=&#34;1045&#34;
+        style=&#34;width: 100%; height: 180px; object-fit: contain;&#34;
+      /&gt;&lt;div class=&#34;hx:mt-auto&#34;&gt;
+      &lt;span class=&#34;hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:pt-4 hx:px-4 hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50&#34;&gt;Mammals&lt;/span&gt;&lt;div class=&#34;hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mb-4 hx:mt-2&#34;&gt;Karen Harris&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;
+&lt;/div&gt;
+
+
+      </description>
+    </item>
     
   </channel>
 </rss>
