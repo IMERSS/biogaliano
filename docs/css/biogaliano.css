@@ -393,46 +393,6 @@ img[src$='#floatleft'] {
     width: 40% !important;
 }
 
-/* same but with figure captions included */
-
-.content figure.floatleft {
-    float: left;
-    display: block;
-    width: 40% !important;
-    max-width: 40%;
-    margin: 0 30px 10px 0;
-    text-align: left;
-}
-
-.content figure.floatleft img {
-    display: block;
-    width: 100% !important;
-    height: auto;
-}
-
-.content figure.floatleft figcaption {
-    text-align: left;
-    font-size: 0.9em;
-}
-
-figure.floatright {
-    float: right;
-    width: 40%;
-    margin: 0 30px 10px 0;
-    text-align: left;
-}
-
-figure.floatright img {
-    display: block;
-    width: 40%;
-    height: auto;
-}
-
-figure.floatright figcaption {
-    text-align: left;
-    font-size: 0.9em;
-}
-
 
 /* full-width banner images */
 
