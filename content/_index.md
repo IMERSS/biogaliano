@@ -1,5 +1,5 @@
 ---
-imerssCover: true
+biogalianoCover: true
 ---
 
 <section class="imerss-cover-block">

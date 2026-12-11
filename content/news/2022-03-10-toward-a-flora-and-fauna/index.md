@@ -5,17 +5,18 @@ date: '2022-03-10'
 slug: []
 categories: []
 tags: []
+thumbnail: Toward_a_Flora_and_Fauna.jpg
 ---
 
 <img src="Algae_Kelp_3.jpg" alt="algae image" style="float: right; width: 120px; margin: 0 0 1em 1em;">
-Our community is formalizing the results of the last century and a half of biodiversity research on Galiano Island, BC, with a series of taxonomic data papers summarizing the island’s flora and fauna. The first instalment in this series was published in the [Biodiversity Data Journal](https://bdj.pensoft.net/article/76050) in 2022, demonstrating the potential for community science to contribute to the global biodiversity research community.  Today our work continues, as we review records for over 4,000 species, across most major phylogenetic branches of the tree of life. As we progress in this initiative, we are at once advancing an inclusive, open-source framework supporting community-based biodiversity research and monitoring in the Salish Sea.
+
+Our community is formalizing the results of the last century and a half of biodiversity research on Galiano Island, BC, with a series of taxonomic data papers summarizing the island’s flora and fauna. The first installment in this series was published in the [Biodiversity Data Journal](https://bdj.pensoft.net/article/76050) in 2022, demonstrating the potential for community science to contribute to the global biodiversity research community.  Today our work continues, as we review records for over 4,000 species, across most major phylogenetic branches of the tree of life. As we progress in this initiative, we are at once advancing an inclusive, open-source framework supporting community-based biodiversity research and monitoring in the Salish Sea.
 
 Galiano Island is part of the San Juan Archipelago, which spans the Canada-USA border in the rain shadow of the Olympic Mountains and Vancouver Island Ranges. This sheltered subregion of the Salish Sea has a Mediterranean-type climate that supports some of Canada’s most imperilled ecosystems, including the highest density of threatened species in British Columbia. The need to foster more meaningful expressions of community-based biodiversity research is especially important in regions such as the Salish Sea, where high biodiversity meets the threat of growing human populations and development. Evidence suggests that more coordinated approaches to biodiversity research, which strengthen connections between professionals and non-professionals, can help to mobilize significant amounts of biodiversity data at a time of critical need. Through this work, we aim to set an example for a localized biodiversity monitoring effort that can be adapted to the bioregional scale, encouraging a paradigm shift towards more inclusive biodiversity research practices.
 
 <img src="Annelida_2-1.jpg" alt="algae image" style="float: left; width: 180px; margin: 0 0 1em 1em;">
 
-**This initiative has enlisted a multidisciplinary, cross-cultural, and transboundary community of practice, including more than 30 taxonomic specialists in a review of the island dataset.
-Contributing authors are listed below.**
+**This initiative has enlisted a multidisciplinary, cross-cultural, and transboundary community of practice, including more than 30 taxonomic specialists in a review of the island dataset.**
 
 
 **Contributing Authors**
@@ -155,7 +156,5 @@ Contributing authors are listed below.**
     imageStyle="width: 100%; height: 180px; object-fit: contain;"
   >}}
 {{< /cards >}}
-
-
 
 
