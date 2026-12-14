@@ -1,10 +1,19 @@
-{{- $logoPath := .Site.Params.navbar.logo.path | default "images/logo.svg" -}}
+<!-- {{- $logoPath := .Site.Params.navbar.logo.path | default "images/logo.svg" -}}
 {{- $logoLink := .Site.Params.navbar.logo.link | default .Site.Home.RelPermalink -}}
 {{- $logoWidth := .Site.Params.navbar.logo.width | default "20" -}}
 {{- $logoHeight := .Site.Params.navbar.logo.height | default "20" -}}
 {{- $logoDarkPath := .Site.Params.navbar.logo.dark | default $logoPath -}}
 {{/* IMERSS overrides to operate site-root-marker and other strategies for using filesystem-relative paths,
-removed a few hard-coded title styles */}}
+removed a few hard-coded title styles */}} -->
+
+<!-- trying unsuccessfully to make a single logo, rather than light-dark pair -->
+{{- if eq $logoPath $logoDarkPath }}
+  <img class="hx-block" src="{{ $logoPath | relURL }}" alt="{{ .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}">
+{{- else }}
+  <img class="hx-block dark:hx-hidden" src="{{ $logoPath | relURL }}" alt="{{ .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}">
+  <img class="hx-hidden dark:hx-block" src="{{ $logoDarkPath | relURL }}" alt="{{ .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}">
+{{- end }}
+
 
 {{- $jsCustom := resources.Get "js/custom.js" -}}
 

@@ -13,7 +13,7 @@ Our transboundary community spans the ancestral territories of Coast Salish peop
   {{< card link="" 
     title="Mount Sutil" 
     subtitle="" 
-    image="images/Mt_Sutil.jpg">}}
+    image="images/Mt._Sutil_View_3-2.jpg">}}
   {{< card link="" 
     title="Bluffs Park" 
     subtitle="" 
@@ -21,7 +21,7 @@ Our transboundary community spans the ancestral territories of Coast Salish peop
   {{< card link="" 
     title="Bellhouse" 
     subtitle="" 
-    image="images/Bellhouse_2.jpg">}}
+    image="images/Bellhouse_2_3-2.jpg">}}
   {{< card link="" 
     title="Sum'nuw" 
     subtitle="Montague Harbour" 
